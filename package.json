@@ -9,15 +9,22 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@tailwindcss/vite": "^4.3.1",
+    "axios": "^1.18.1",
     "element-plus": "^2.14.2",
     "pinia": "^3.0.4",
+    "swiper": "^12.2.0",
+    "tailwindcss": "^4.3.1",
     "vue": "^3.5.32",
     "vue-router": "^5.0.4"
   },
   "devDependencies": {
+    "@iconify-json/ep": "^1.2.4",
     "@vitejs/plugin-vue": "^6.0.6",
     "@vitejs/plugin-vue-jsx": "^5.1.5",
     "unplugin-auto-import": "^21.0.0",
+    "unplugin-icons": "^23.0.1",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.0.8",
     "vite-plugin-vue-devtools": "^8.1.1"

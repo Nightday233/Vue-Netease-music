@@ -36,3 +36,11 @@ npm run dev
 ```sh
 npm run build
 ```
+
+````关于 tailwindCss 没有代码提示问题
+```安装Tailwind CSS IntelliSense 插件，并且切换到 预发布版本，确保是最新版的
+
+
+Api文档地址 https://neteasecloudmusicapienhanced.js.org/#/ 注意Api来源网上非网易云官方的github公开项目，需要下载相关 node 项目来运行
+
+````
